@@ -1,0 +1,18 @@
+{
+  "lang": "id",
+  "transfer": {
+    "threshold": 250000000,
+    "low_fee": 6500,
+    "high_fee": 15000
+  },
+  "methods": [
+    "BTO (real-time)",
+    "SKN",
+    "RTGS",
+    "BI FAST"
+  ],
+  "confirmation": {
+    "en": "yes",
+    "id": "ya"
+  }
+}
